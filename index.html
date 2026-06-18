@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Personal Portfolio</title>
+  <style>
+    /* Base styling */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8; /* Off‑white background */
+      color: #ff1493; /* Hot pink text */
+    }
+
+    /* Create a wrapper with thick margins */
+    .wrapper {
+      margin: 40px; /* margin around main content */
+      border: 10px solid transparent; /* space for decorative background */
+      position: relative;
+    }
+
+    /* Decorative background using music notes */
+    body::before {
+      content: "♫ 🎵 🎶 ♫ 🎵 🎶 ♫ 🎵 🎶";
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      font-size: 24px;
+      color: #ff1493;
+      writing-mode: vertical-rl; /* vertical placement */
+    }
+    body::after {
+      content: "🎶 🎵 ♫ 🎶 🎵 ♫ 🎶 🎵 ♫";
+      position: fixed;
+      bottom: 10px;
+      right: 10px;
+      font-size: 24px;
+      color: #ff1493;
+      writing-mode: vertical-rl;
+    }
+
+    /* Navigation bar */
+    nav {
+      background-color: #ffffff;
+      padding: 1em;
+      text-align: center;
+      border-bottom: 2px solid #ff1493;
+    }
+    nav a {
+      color: #ff1493;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Section layout */
+    section {
+      padding: 40px;
+      max-width: 800px;
+      margin: auto;
+    }
+    h1, h2 {
+      color: #ff1493;
+    }
+
+    /* Hobby cards */
+    .hobby {
+      background-color: #ffffff;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 8px;
+      border: 1px solid #ff1493;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #ffffff;
+      text-align: center;
+      padding: 20px;
+      color: #ff1493;
+      border-top: 2px solid #ff1493;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+    <!-- Navigation -->
+    <nav>
+      <a href="#intro">Intro</a>
+      <a href="#background">Background</a>
+      <a href="#hobbies">Hobbies</a>
+    </nav>
+
+    <!-- Intro section -->
+    <section id="intro">
+      <h1>Hello, I'm Haspreet Kaur </h1>
+      <p>Welcome to my personal portfolio! This site is a quick way to get to know me.</p>
+    </section>
+
+    <!-- Background section -->
+    <section id="background">
+      <h2>My Background</h2>
+      <p>I’m currently a student at XIM University, pursuing my MBA in Business Management. I have done my undergraduation in BA Psychology from Jai Hind College. 
+         I enjoy learning, building projects, and connecting with people who share similar interests.</p>
+    </section>
+
+    <!-- Hobbies section -->
+    <section id="hobbies">
+      <h2>My Hobbies & Interests</h2>
+      <div class="hobby">
+        <h3>🎵 Music</h3>
+        <p>I love listening to artists like The Chainsmokers, Zara Larsson, and Alan Walker.</p>
+      </div>
+      <div class="hobby">
+        <h3>📚 Reading</h3>
+        <p>Exploring psychology, business, and self‑growth books keeps me inspired.</p>
+      </div>
+      <div class="hobby">
+        <h3>🎮 Games</h3>
+        <p>Word games like Wordle and Quordle are my favorite way to relax and challenge myself.</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 My Portfolio</p>
+    </footer>
+  </div>
+
+</body>
+</html>
